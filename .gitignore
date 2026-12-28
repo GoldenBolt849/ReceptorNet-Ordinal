@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data (should download from GDC)
+WSI/
+WSI_tiles/
+*.svs
+
+# Model weights and checkpoints
+model/
+*.pt
+*.pth
+
+# macOS system files
+.DS_Store
+
+# Local manifests and exports
+folder_contents.txt
+downloaded_wsi_df.txt
+final_manifest_df.txt
+full_manifest_df.txt
