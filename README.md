@@ -3,7 +3,7 @@
 This is a deep learning pipeline using PyTorch to predict ordinal Estrogen Receptor (ER) positivity classes in breast cancer from TCGA-BRCA whole slide images (WSIs), using multiple instance learning (MIL) with an attention mechanism.
 
 ## Overview
-- **Architecture:** `ReceptorNet` — a ResNet-50 feature extractor paired with an attention-based aggregation module and an ordinal decision module. In the paper, the model is referred to as ReceptorNet-Ordinal, but in the code, it is referred to as ReceptorNet. ReceptorNet-Ordinal is adapted from ReceptorNet (binary ER+/ER- classification) of Naik et al. (2020).
+- **Architecture:** `ReceptorNet` - a ResNet-50 feature extractor paired with an attention-based aggregation module and an ordinal decision module. In the paper, the model is referred to as ReceptorNet-Ordinal, but in the code, it is referred to as ReceptorNet. ReceptorNet-Ordinal is adapted from ReceptorNet (binary ER+/ER- classification) of Naik et al. (2020).
 - **Loss & Sampling:** `WeightedOrdinalLoss` (inverse-frequency class-weighted ordinal cross-entropy loss) combined with a `WeightedRandomSampler` (class-balanced weighted random sampler) to handle class imbalance across four ER positivity levels:
   - **Class 0:** ER-low/negative (`<10%` or ER-negative)
   - **Class 1:** ER-moderate (`10–49%`)
@@ -12,7 +12,7 @@ This is a deep learning pipeline using PyTorch to predict ordinal Estrogen Recep
 - **Evaluation Metrics:** Quadratic Weighted Kappa (QWK), Mean Absolute Error (MAE), exact and adjacent (±1 class) match accuracy, per-threshold cumulative AUCs, per-class classification metrics (support, precision, recall, and F1-score) and a confusion matrix.
 
 ## Repository Contents
-- `ReceptorNet_Ordinal.ipynb` — Full pipeline covering tissue masking, tile extraction using `OpenSlide`, clinical label mapping, `ReceptorNet-Ordinal` training, and final test evaluation.
+- `ReceptorNet_Ordinal.ipynb` - Full pipeline covering tissue masking, tile extraction using `OpenSlide`, clinical label mapping, `ReceptorNet-Ordinal` training, and final test evaluation.
 
 ## Data
 Data (TCGA-BRCA WSIs and clinical metadata) should be downloaded directly from the NCI Genomic Data Commons (GDC). Items to be downloaded:
