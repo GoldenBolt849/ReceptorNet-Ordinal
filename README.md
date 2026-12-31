@@ -12,7 +12,7 @@ This is a deep learning pipeline using PyTorch to predict ordinal Estrogen Recep
 - **Evaluation Metrics:** Quadratic Weighted Kappa (QWK), Mean Absolute Error (MAE), exact and adjacent (±1 class) match accuracy, per-threshold cumulative AUCs, per-class classification metrics (support, precision, recall, and F1-score) and a confusion matrix.
 
 ## Repository Contents
-- `ReceptorNet_Ordinal.ipynb` — Tissue masking, tile extraction using `OpenSlide`, clinical label mapping, `ReceptorNet-Ordinal` training, and final test evaluation.
+- `ReceptorNet_Ordinal.ipynb` — Full pipeline covering tissue masking, tile extraction using `OpenSlide`, clinical label mapping, `ReceptorNet-Ordinal` training, and final test evaluation.
 
 ## Data
 Data (TCGA-BRCA WSIs and clinical metadata) should be downloaded directly from the NCI Genomic Data Commons (GDC). Items to be downloaded:
@@ -59,7 +59,7 @@ Per-threshold cumulative Area Under Curve (AUC) scores of ReceptorNet-Ordinal on
 
 ## Notes on reproducibility
 - Random seeds were not fixed for training or tile sampling.
-- Each test slide is evaluated with one randomly drawn bag of 50 of its tissue tiles.
+- Each test slide was evaluated with one randomly drawn bag of 50 of its tissue tiles.
 - The train/validation/test split uses `random_state=42`, but different machines may produce different splits as the slide order depends on the file system. Hence, re-running the code will give similar but not identical results.
 
 ## License
